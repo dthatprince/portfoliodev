@@ -24,7 +24,7 @@ class Settings(BaseSettings):
     SMTP_FROM_EMAIL: Optional[str] = None
     
     # CORS
-    CORS_ORIGINS: list = ["*"]
+    CORS_ORIGINS: list = [str]
     
     # File Upload
     UPLOAD_DIR: str = "uploads"
