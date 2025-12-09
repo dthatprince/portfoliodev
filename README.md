@@ -99,7 +99,7 @@ portfolio-backend/
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo>
+git clone https://github.com/dthatprince/portfoliodev
 cd portfolio-backend
 ```
 
